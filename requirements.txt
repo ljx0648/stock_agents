@@ -1,0 +1,8 @@
+anthropic
+yfinance>=1.2.0
+requests
+rich
+python-dotenv
+ta
+textblob
+numpy
